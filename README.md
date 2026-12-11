@@ -109,7 +109,13 @@ Model Context Protocol servers that expose the API to agents.
 
 Which operations an agent can call, which act, and which need a human in the loop.
 
-- [Payjp Agentic Access](https://apis.io/agentic-access/payjp/payjp-agentic-access/)
+- [PAY.JP Agentic Access](https://apis.io/agentic-access/payjp/payjp-agentic-access/)
+
+#### JSON-LD (1)
+
+Linked-data contexts for the provider's vocabulary.
+
+- [Payjp Context](https://apis.io/jsonld/payjp/payjp-context/)
 
 #### Collections (28)
 
@@ -146,48 +152,55 @@ Postman and Open Collection request collections.
 
 OpenAPI overlays, including conversational phrasing for each operation.
 
-- [Payjp 3D Secure Api Phrasing Overlay](https://apis.io/overlays/payjp/payjp-3d-secure-api-phrasing-overlay/)
-- [Payjp Account Api Phrasing Overlay](https://apis.io/overlays/payjp/payjp-account-api-phrasing-overlay/)
-- [Payjp Balances Api Phrasing Overlay](https://apis.io/overlays/payjp/payjp-balances-api-phrasing-overlay/)
-- [Payjp Cards Api Phrasing Overlay](https://apis.io/overlays/payjp/payjp-cards-api-phrasing-overlay/)
-- [Payjp Charges Api Phrasing Overlay](https://apis.io/overlays/payjp/payjp-charges-api-phrasing-overlay/)
-- [Payjp Customers Api Phrasing Overlay](https://apis.io/overlays/payjp/payjp-customers-api-phrasing-overlay/)
-- [Payjp Events Api Phrasing Overlay](https://apis.io/overlays/payjp/payjp-events-api-phrasing-overlay/)
-- [Payjp Openapi Overlay](https://apis.io/overlays/payjp/payjp-openapi-overlay/)
-- [Payjp Plans Api Phrasing Overlay](https://apis.io/overlays/payjp/payjp-plans-api-phrasing-overlay/)
-- [Payjp Platform Api Phrasing Overlay](https://apis.io/overlays/payjp/payjp-platform-api-phrasing-overlay/)
-- [Payjp Statements Api Phrasing Overlay](https://apis.io/overlays/payjp/payjp-statements-api-phrasing-overlay/)
-- [Payjp Subscriptions Api Phrasing Overlay](https://apis.io/overlays/payjp/payjp-subscriptions-api-phrasing-overlay/)
-- [Payjp Terms Api Phrasing Overlay](https://apis.io/overlays/payjp/payjp-terms-api-phrasing-overlay/)
-- [Payjp Tokens Api Phrasing Overlay](https://apis.io/overlays/payjp/payjp-tokens-api-phrasing-overlay/)
-- [Payjp Transfers Api Phrasing Overlay](https://apis.io/overlays/payjp/payjp-transfers-api-phrasing-overlay/)
+- [PAY.JP 3D Secure Api Phrasing Overlay](https://apis.io/overlays/payjp/payjp-3d-secure-api-phrasing-overlay/)
+- [PAY.JP Account Api Phrasing Overlay](https://apis.io/overlays/payjp/payjp-account-api-phrasing-overlay/)
+- [PAY.JP Balances Api Phrasing Overlay](https://apis.io/overlays/payjp/payjp-balances-api-phrasing-overlay/)
+- [PAY.JP Cards Api Phrasing Overlay](https://apis.io/overlays/payjp/payjp-cards-api-phrasing-overlay/)
+- [PAY.JP Charges Api Phrasing Overlay](https://apis.io/overlays/payjp/payjp-charges-api-phrasing-overlay/)
+- [PAY.JP Customers Api Phrasing Overlay](https://apis.io/overlays/payjp/payjp-customers-api-phrasing-overlay/)
+- [PAY.JP Events Api Phrasing Overlay](https://apis.io/overlays/payjp/payjp-events-api-phrasing-overlay/)
+- [PAY.JP Openapi Overlay](https://apis.io/overlays/payjp/payjp-openapi-overlay/)
+- [PAY.JP Plans Api Phrasing Overlay](https://apis.io/overlays/payjp/payjp-plans-api-phrasing-overlay/)
+- [PAY.JP Platform Api Phrasing Overlay](https://apis.io/overlays/payjp/payjp-platform-api-phrasing-overlay/)
+- [PAY.JP Statements Api Phrasing Overlay](https://apis.io/overlays/payjp/payjp-statements-api-phrasing-overlay/)
+- [PAY.JP Subscriptions Api Phrasing Overlay](https://apis.io/overlays/payjp/payjp-subscriptions-api-phrasing-overlay/)
+- [PAY.JP Terms Api Phrasing Overlay](https://apis.io/overlays/payjp/payjp-terms-api-phrasing-overlay/)
+- [PAY.JP Tokens Api Phrasing Overlay](https://apis.io/overlays/payjp/payjp-tokens-api-phrasing-overlay/)
+- [PAY.JP Transfers Api Phrasing Overlay](https://apis.io/overlays/payjp/payjp-transfers-api-phrasing-overlay/)
+
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [PAY.JP API Rules](https://apis.io/rules/payjp/payjp-rules/)
 
 #### Security (4)
 
 Authentication, trust centre, and vulnerability disclosure.
 
-- [Payjp Authentication](https://apis.io/security/payjp/payjp-authentication/)
-- [Payjp Domain Security](https://apis.io/security/payjp/payjp-domain-security/)
-- [Payjp Trust Center](https://apis.io/security/payjp/payjp-trust-center/)
-- [Payjp Vulnerability Disclosure](https://apis.io/security/payjp/payjp-vulnerability-disclosure/)
+- [PAY.JP Authentication](https://apis.io/security/payjp/payjp-authentication/)
+- [PAY.JP Domain Security](https://apis.io/security/payjp/payjp-domain-security/)
+- [PAY.JP Trust Center](https://apis.io/security/payjp/payjp-trust-center/)
+- [PAY.JP Vulnerability Disclosure](https://apis.io/security/payjp/payjp-vulnerability-disclosure/)
 
-#### Plans and pricing (1)
+#### Plans and pricing (2)
 
 Published plans, tiers and prices.
 
-- [Payjp Plans Pricing](https://apis.io/plans/payjp/payjp-plans-pricing/)
+- [PAY.JP Plans Pricing](https://apis.io/plans/payjp/payjp-plans-pricing/)
+- [PAY.JP Price Estimates](https://apis.io/plans/payjp/payjp-price-estimates/)
 
 #### Rate limits (1)
 
 Published request limits.
 
-- [Payjp Rate Limits](https://apis.io/rate-limits/payjp/payjp-rate-limits/)
+- [PAY.JP Rate Limits](https://apis.io/rate-limits/payjp/payjp-rate-limits/)
 
 #### FinOps (1)
 
 What the API costs to run, by operation.
 
-- [Payjp Finops](https://apis.io/finops/payjp/payjp-finops/)
+- [PAY.JP Finops](https://apis.io/finops/payjp/payjp-finops/)
 
 ## Where to find this API
 
@@ -208,18 +221,18 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 ## API Evangelist rating
 
-**Kin Score 63.8** — strong · rubric 0.25.0 · scored 2026-10-23
+**Kin Score 69.5** — exemplar · rubric 0.30.0 · scored 2026-12-05
 
 | Facet | Score |
 |---|---|
 | Discoverability | 73.2 |
-| Contract quality | 55.2 |
-| Contract governance | 18.2 |
-| Operational transparency | 68.4 |
+| Contract quality | 56.6 |
+| Contract governance | 31.8 |
+| Operational transparency | 64.3 |
 | Developer ergonomics | 74.4 |
-| Access clarity | 68.4 |
+| Access clarity | 89.4 |
 
-**Agent readiness 31.6** — agent-ready
+**Agent readiness 38.4** — agent-ready
 
 | Agent-readiness dimension | Result |
 |---|---|
@@ -229,10 +242,10 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | MCP Server | — |
 | Auth Clarity | bearer (partial credit) |
 | Idempotency | — |
-| Error Semantics | documented (partial credit) |
-| OpenAPI Examples | — |
+| Error Semantics | verified |
+| OpenAPI Examples | verified |
 | Rate Limit Signal | derived (partial credit) |
-| Event Surface Described | yes |
+| Event Surface Described | verified |
 | Agent Skills | derived (partial credit) |
 | Well Known Catalog | — |
 | Consent Identity | — |
@@ -244,6 +257,11 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Agentic Commerce | — |
 | Pagination Ratio | paginated |
 | Operation Distinctiveness | distinct |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
 
 **Regulatory alignment 44.6** — Payments
 
