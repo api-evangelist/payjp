@@ -64,7 +64,7 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-PAY.JP is an online payment service operated by PAY, Inc. (PAY株式会社) in Japan. Its Stripe-style REST API lets merchants create charges, tokenize cards, manage customers, run subscriptions (定期課金), and settle transfers (入金) in Japanese yen, with a Platform API (beta) for marketplace/multi-tenant payouts.
+PAY.JP is an online payment service operated by PAY, Inc. (PAY株式会社) in Japan. It provides a Stripe‑style REST API that enables merchants to create charges, tokenize credit cards, manage customer data, handle subscriptions (定期課金), and settle transfers (入金) in Japanese yen. Additionally, PAY.JP offers a Platform API (beta) for marketplace and multi‑tenant payouts, comprehensive reporting, webhook notifications, and robust security features such as 3‑D Secure and PCI‑DSS compliance, making it a versatile solution for businesses operating in the Japanese market.
 
 **Areas:** Payments · Fintech · Japan · Credit Cards · Subscription · Tokenization
 
